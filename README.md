@@ -177,9 +177,8 @@ A scalable e-commerce platform built with ASP.NET Core and SQL Server.
 
 # 📫 Connect With Me
 
-- 📧 Email: **YOUR_EMAIL**
-- 💼 LinkedIn: **YOUR_LINKEDIN_URL**
-- 🌐 Portfolio: **YOUR_PORTFOLIO_URL**
+- 📧 Email: anilkolawale07@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/anil-kolawale-449420329
 
 ---
 
