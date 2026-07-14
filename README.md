@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Anil Kolawale Banner" width="100%">
+</p>
+
 <h1 align="center">Hi 👋, I'm Anil Kolawale</h1>
 
 <h3 align="center">
