@@ -82,73 +82,79 @@ I build scalable, enterprise-grade web applications using <strong>ASP.NET Core</
 
 # 🚀 Featured Projects
 
-## 🌾 AgriLedger
+## 🌾 AgriLedger – Farm Expense & Crop Management System
 
-A mobile-first Farm Expense & Crop Management platform built using **ASP.NET Core**, **React**, and **SQL Server**.
+**Tech Stack:** ASP.NET Core Web API • React • SQL Server • Entity Framework Core • JWT Authentication
 
-### Key Features
+A production-ready farm management platform designed to help farmers efficiently manage daily farm operations, including expense tracking, crop management, income records, and receipt storage. Built using Clean Architecture with a focus on scalability, maintainability, and a mobile-first user experience.
 
-- Expense Tracking
-- Income Management
-- Receipt Upload
-- Mobile-First Design
-- English & Marathi Support
-- Clean Architecture
-- JWT Authentication
+### Highlights
 
----
+- 🌱 Farm Expense & Income Management
+- 🌾 Crop Management
+- 📸 Receipt Upload & Storage
+- 🔐 Secure JWT Authentication
+- 📱 Mobile-First Responsive UI
+- 🏗️ Clean Architecture & Repository Pattern
 
-## 🤖 AI Recruitment & Applicant Tracking System
-
-An enterprise-grade recruitment platform built with **ASP.NET Core**, **React**, and **SQL Server**.
-
-### Key Features
-
-- Resume Parsing
-- AI Candidate Ranking
-- Interview Scheduling
-- Role-Based Authentication
-- Analytics Dashboard
-- REST APIs
+🔗 **Repository:** https://github.com/anilkolawale/AgriLedger
 
 ---
 
-## ⚖️ AI Legal Assistant (RAG)
+## 🤖 HireNexus AI – Recruitment & Applicant Tracking System
 
-An AI-powered legal assistant built using Retrieval-Augmented Generation (RAG).
+**Tech Stack:** ASP.NET Core Web API • React • SQL Server • AI Integration
 
-### Tech Stack
+An AI-powered recruitment platform that streamlines the hiring lifecycle by managing job postings, candidate applications, interview scheduling, and intelligent candidate evaluation. Designed with enterprise hiring workflows in mind.
 
-- React
-- FastAPI
-- LangChain
-- Ollama
-- FAISS
-- Local LLM
+### Highlights
 
-### Features
+- 📄 AI Resume Parsing
+- 🎯 Candidate Ranking & Skill Matching
+- 📅 Interview Scheduling
+- 👥 Role-Based Authentication
+- 📊 Recruitment Dashboard & Analytics
+- 🔗 RESTful APIs with JWT Authentication
 
-- Semantic Search
-- Citation-Based Responses
-- PDF Upload
-- Vector Search
+🔗 **Repository:** https://github.com/anilkolawale/HireNexus-AI
 
 ---
 
-## 🛒 E-Commerce Platform
+## ⚖️ Maharashtra Local Law Navigator
 
-A scalable e-commerce platform built with ASP.NET Core and SQL Server.
+**Tech Stack:** React • FastAPI • LangChain • Ollama • FAISS • Retrieval-Augmented Generation (RAG)
 
-### Features
+An AI-powered legal assistant that enables users to search and understand Maharashtra-specific legal information using Retrieval-Augmented Generation (RAG). The system retrieves relevant legal documents before generating responses to improve accuracy and reduce AI hallucinations.
 
-- User Authentication
-- Product Management
-- Shopping Cart
-- Order Management
-- Admin Dashboard
+### Highlights
+
+- 🤖 RAG-Based Question Answering
+- 📚 Semantic Search with FAISS
+- 📄 Legal Document Processing
+- 🧠 Local LLM Integration using Ollama
+- 🔍 Citation-Aware Responses
+- 💬 Conversational AI Interface
+
+🔗 **Repository:** https://github.com/anilkolawale/Maharashtra-Local-Law-Navigator
 
 ---
 
+## 🛡️ AgriShield – Smart Agriculture Platform
+
+**Tech Stack:** ASP.NET Core • React • SQL Server • AI Integration
+
+An intelligent agriculture platform focused on improving farming productivity through technology-driven solutions. AgriShield helps farmers monitor crops, manage agricultural activities, and make informed decisions using modern web technologies.
+
+### Highlights
+
+- 🌾 Smart Farm Management
+- 📊 Crop Monitoring
+- 📈 Agricultural Insights
+- 🤖 AI-Enabled Features
+- 📱 Responsive User Interface
+- 🔒 Secure User Authentication
+
+🔗 **Repository:** https://github.com/anilkolawale/AgriShield
 # 📈 GitHub Statistics
 
 <p align="center">
@@ -181,7 +187,7 @@ A scalable e-commerce platform built with ASP.NET Core and SQL Server.
 
 # 📫 Connect With Me
 
-- 📧 Email: anilkolawale07@gmail.com
+- 📧 Email: kolawaleanil07@gmail.com
 - 💼 LinkedIn: www.linkedin.com/in/anil-kolawale-449420329
 
 ---
